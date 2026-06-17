@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>PearlSmile Dental Clinic</title>
+  <meta name="description" content="Premium dental clinic offering teeth cleaning, whitening, implants, root canal, and braces in New Delhi.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="config.js"></script>
+  <script src="js/seo.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar" aria-label="Main navigation">
+    <div class="navbar__inner container">
+      <a href="#hero" class="navbar__logo" id="navbar-logo"></a>
+      <nav class="navbar__nav" id="navbar-nav" aria-label="Primary"></nav>
+      <a href="#contact" class="navbar__cta btn btn--primary btn--sm" id="navbar-cta"></a>
+      <button class="navbar__toggle" id="navbar-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu (outside navbar so it stays fixed on scroll) -->
+  <div class="navbar__mobile" id="navbar-mobile" aria-hidden="true">
+    <button class="navbar__mobile-close" id="navbar-mobile-close" type="button" aria-label="Close menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M18 6L6 18M6 6l12 12"/>
+      </svg>
+    </button>
+    <nav class="navbar__mobile-nav" id="navbar-mobile-nav"></nav>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="hero" aria-label="Hero"></section>
+
+    <!-- Dental Treatments -->
+    <section class="services section" id="services" aria-label="Dental treatments"></section>
+
+    <!-- Why Choose Us -->
+    <section class="why section" id="why" aria-label="Why choose us"></section>
+
+    <!-- Smile Gallery -->
+    <section class="gallery section" id="gallery" aria-label="Smile gallery"></section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section" id="testimonials" aria-label="Testimonials"></section>
+
+    <!-- FAQ -->
+    <section class="faq section" id="faq" aria-label="FAQ"></section>
+
+    <!-- Contact -->
+    <section class="contact section" id="contact" aria-label="Contact"></section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer" aria-label="Footer"></footer>
+
+  <!-- Gallery Modal -->
+  <div class="gallery-modal" id="gallery-modal" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
+    <div class="gallery-modal__backdrop" id="gallery-modal-backdrop"></div>
+    <div class="gallery-modal__container">
+      <button class="gallery-modal__close" id="gallery-modal-close" aria-label="Close preview">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <button class="gallery-modal__nav gallery-modal__nav--prev" id="gallery-modal-prev" aria-label="Previous image">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <button class="gallery-modal__nav gallery-modal__nav--next" id="gallery-modal-next" aria-label="Next image">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
+      <figure class="gallery-modal__figure">
+        <div class="gallery-modal__image-wrap">
+          <img class="gallery-modal__image" id="gallery-modal-image" src="" alt="" />
+        </div>
+        <figcaption class="gallery-modal__caption" id="gallery-modal-caption"></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- Privacy Policy Popup -->
+  <div class="legal-modal" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" hidden>
+    <div class="legal-modal__backdrop" id="privacy-modal-backdrop"></div>
+    <div class="legal-modal__panel">
+      <button class="legal-modal__close" id="privacy-modal-close" type="button" aria-label="Close privacy policy">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="legal-modal__content" id="privacy-modal-content"></div>
+    </div>
+  </div>
+
+  <!-- Terms of Service Popup -->
+  <div class="legal-modal" id="terms-modal" role="dialog" aria-modal="true" aria-labelledby="terms-modal-title" hidden>
+    <div class="legal-modal__backdrop" id="terms-modal-backdrop"></div>
+    <div class="legal-modal__panel">
+      <button class="legal-modal__close" id="terms-modal-close" type="button" aria-label="Close terms of service">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="legal-modal__content" id="terms-modal-content"></div>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
